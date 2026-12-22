@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1d35">
+<title>TrendDrop — Smart Finds. Everyday Wins.</title>
+<meta name="description" content="Discover useful gadgets and everyday essentials with TrendDrop.">
+<style>
+:root{--navy:#0b1d35;--blue:#2463a6;--ice:#dcecff;--pale:#f3f7fc;--ink:#17263a;--muted:#66758a;--line:#e3eaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+.topbar{background:var(--navy);color:#dcecff;text-align:center;padding:9px 12px;font-size:12px;letter-spacing:.12em}
+header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1.4px;color:var(--navy)}.logo span{color:#4b8bd0}
+nav{display:flex;gap:26px;font-size:14px;color:#526176}nav a:hover{color:var(--blue)}
+.pill{border:0;border-radius:999px;background:var(--navy);color:#fff;padding:12px 19px;font-weight:700;font-size:13px}
+.hero{background:linear-gradient(120deg,#091a30,#12365e 65%,#d8e9fa);color:#fff;padding:78px 0 74px;overflow:hidden}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#b9d8fb;font-weight:800}
+h1{font-size:clamp(42px,7vw,76px);line-height:.98;letter-spacing:-.055em;margin:18px 0}
+.hero p{color:#d7e7f8;font-size:17px;line-height:1.7;max-width:510px}
+.hero-cta{display:inline-block;background:#fff;color:var(--navy);padding:14px 22px;border-radius:999px;font-weight:800;margin-top:13px}
+.hero-art{min-height:300px;border:1px solid #ffffff33;border-radius:28px;background:linear-gradient(145deg,#ffffff20,#ffffff08);display:grid;place-items:center;position:relative}
+.hero-art:before{content:"TD.";font-size:clamp(100px,17vw,190px);font-weight:950;letter-spacing:-.1em;color:#ffffff1c}
+.hero-chip{position:absolute;bottom:22px;right:22px;background:#ffffffeb;color:var(--navy);padding:12px 16px;border-radius:14px;font-size:12px;font-weight:800}
+.section{padding:70px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:850}
+h2{font-size:clamp(29px,4vw,42px);letter-spacing:-.04em;margin:8px 0 0;color:var(--navy)}
+.sub{color:var(--muted);line-height:1.65;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 15px 35px #102b5010}
+.art{height:205px;background:linear-gradient(145deg,#eef5fc,#dbe9f7);display:grid;place-items:center;position:relative;overflow:hidden}
+.art .symbol{font-size:76px;filter:drop-shadow(0 12px 10px #18395c22)}
+.art small{position:absolute;top:14px;left:14px;background:#fff;color:#31577f;border-radius:999px;padding:7px 10px;font-size:10px;font-weight:800;letter-spacing:.08em}
+.cardbody{padding:19px}.card h3{margin:0 0 8px;font-size:17px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}.status{display:inline-block;margin-top:14px;color:#315f91;font-size:11px;font-weight:850;letter-spacing:.09em;text-transform:uppercase}
+.note{margin-top:22px;background:#f5f8fc;border:1px solid var(--line);padding:16px 18px;border-radius:14px;color:#66758a;font-size:12px;line-height:1.6}
+.why{background:var(--pale)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}.feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px}.feature b{display:block;color:var(--navy);margin:10px 0 6px}.feature p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}.about-mark{background:var(--navy);color:white;border-radius:24px;min-height:230px;display:grid;place-items:center;font-size:84px;font-weight:950;letter-spacing:-.1em}
+.contact{background:var(--navy);color:#fff;border-radius:24px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}.contact h2{color:#fff}.contact p{color:#c7d8eb;line-height:1.6}
+footer{background:#071426;color:#b5c7dc;padding:28px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.nav{height:64px}nav{gap:12px;font-size:12px}.nav .pill{display:none}.hero{padding:55px 0}.hero-inner,.about{grid-template-columns:1fr}.hero-art{min-height:190px}.grid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}.section{padding:52px 0}.section-head{display:block}.contact{display:block}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.art{height:190px}nav a:nth-child(2){display:none}}
+</style>
+</head>
+<body>
+<div class="topbar">SMART FINDS · EVERYDAY WINS · TRENDDROP</div>
+<header><div class="wrap nav">
+<a class="logo" href="#">TRENDDROP<span>.</span></a>
+<nav><a href="#shop">Discover</a><a href="#about">Our story</a><a href="#contact">Contact</a></nav>
+<a class="pill" href="#shop">Explore finds</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner">
+<div><div class="eyebrow">Useful things. Better everyday.</div>
+<h1>Small finds.<br>Big difference.</h1>
+<p>Discover clever gadgets and practical everyday essentials that make life a little easier. Welcome to TrendDrop.</p>
+<a class="hero-cta" href="#shop">Explore our finds&nbsp; ↘</a></div>
+<div class="hero-art"><div class="hero-chip">SMART FINDS. EVERYDAY WINS.</div></div>
+</div></section>
+<section class="section" id="shop"><div class="wrap">
+<div class="section-head"><div><div class="kicker">The first collection</div><h2>Everyday upgrades</h2></div><p class="sub">A first look at the useful gadgets we're exploring. Product availability will be announced after supplier and sample checks.</p></div>
+<div class="grid">
+<article class="card"><div class="art"><small>FEATURED FIND</small><div class="symbol">▱</div></div><div class="cardbody"><h3>Foldable phone stand</h3><p>A compact stand concept for keeping your phone comfortably positioned at your desk.</p><span class="status">Coming soon · Supplier check</span></div></article>
+<article class="card"><div class="art"><small>COMING SOON</small><div class="symbol">◉</div></div><div class="cardbody"><h3>Phone grip & stand</h3><p>A handy phone accessory concept for a more secure everyday hold.</p><span class="status">Coming soon · Supplier check</span></div></article>
+<article class="card"><div class="art"><small>COMING SOON</small><div class="symbol">⌁</div></div><div class="cardbody"><h3>Cable organiser clips</h3><p>A simple desk accessory concept to help keep charging cables in place.</p><span class="status">Coming soon · Supplier check</span></div></article>
+<article class="card"><div class="art"><small>COMING SOON</small><div class="symbol">⌨</div></div><div class="cardbody"><h3>Keyboard cleaning kit</h3><p>A practical cleaning-kit concept for keyboards and everyday tech accessories.</p><span class="status">Coming soon · Supplier check</span></div></article>
+<article class="card"><div class="art"><small>COMING SOON</small><div class="symbol">✳</div></div><div class="cardbody"><h3>Reusable lint remover</h3><p>A reusable fabric-care accessory concept for clothes and household textiles.</p><span class="status">Coming soon · Supplier check</span></div></article>
+</div>
+<div class="note"><b>Product note:</b> These are illustrative product concepts, not confirmed stock or exact supplier photographs. No orders or payments are being accepted on this preview site.</div>
+</div></section>
+<section class="section why"><div class="wrap"><div class="kicker">The TrendDrop approach</div><h2>Useful by design.</h2><div class="features">
+<div class="feature"><div>✦</div><b>Practical discoveries</b><p>We look for simple products with a useful purpose in everyday life.</p></div>
+<div class="feature"><div>⌁</div><b>Clear information</b><p>Product details and availability will be shared only after verification.</p></div>
+<div class="feature"><div>♡</div><b>Customer-first</b><p>Our goal is a straightforward shopping experience with clear support and policies.</p></div>
+</div></div></section>
+<section class="section" id="about"><div class="wrap about"><div class="about-mark">TD.</div><div><div class="kicker">A little about us</div><h2>Meet TrendDrop.</h2><p class="sub">TrendDrop is a new gadget and everyday-finds concept built around one idea: small, useful discoveries can make everyday routines easier. We're carefully checking products and suppliers before opening orders.</p></div></div></section>
+<section class="section" id="contact"><div class="wrap contact"><div><div class="kicker" style="color:#a9cfff">Stay in the loop</div><h2>Something new is dropping.</h2><p>Follow along for product reveals and launch updates.</p></div><a class="hero-cta" href="https://www.instagram.com/trenddrop.world/" target="_blank" rel="noopener">Follow @trenddrop.world ↗</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© TrendDrop. Smart finds. Everyday wins.</span><span>Launch preview · Orders not yet open</span></div></footer>
+</body></html>
